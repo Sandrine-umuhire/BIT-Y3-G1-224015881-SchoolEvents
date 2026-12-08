@@ -1,0 +1,1 @@
+<section class="card narrow center"><h1>Session expired</h1><p>Invalid or missing security token. Please go back, refresh the page and try again.</p><a class="btn" href="<?= e(url('events/index')) ?>">Back to events</a></section>
