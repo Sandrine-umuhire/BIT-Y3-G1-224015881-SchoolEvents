@@ -1,4 +1,7 @@
 # Online School Event Management System
+## Demo Video
+Watch the demonstration of the Online School Event Management System:
+https://drive.google.com/file/d/1MNW54ANA9-g0R3ueVBW04LTSyG7wCNq9/view?usp=sharing
 
 **Student:** UMUHIRE SANDRINE — **Reg No:** 224015881
 **Repo name:** `BIT-Y3-G1-224015881-SchoolEvents`
